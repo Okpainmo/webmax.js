@@ -26,8 +26,8 @@
     "webmax": "file:../dist"
   },
   "scripts": {
-    "start": "node init && react-scripts start",
-    "build": "node init && react-scripts build",
+    "start": "node initiate && react-scripts start",
+    "build": "node initiate && react-scripts build",
     "test": "react-scripts test",
     "eject": "react-scripts eject"
   },

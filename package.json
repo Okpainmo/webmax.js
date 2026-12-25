@@ -34,8 +34,8 @@
   "scripts": {
     "compile": "tsc -p ./tsconfig.json",
     "prebuild": "rimraf dist",
-    "build": "node init && tsc",
-    "dev": "node init && npm run compile",
+    "build": "node initiate && tsc",
+    "dev": "node initiate && npm run compile",
     "lint": "eslint --ext .js,.ts src/",
     "fix": "npm run lint --fix"
   },
